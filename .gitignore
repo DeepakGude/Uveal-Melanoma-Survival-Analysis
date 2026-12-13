@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+.env
+/data/raw/
+/data/processed/
+/results/generated/
+*.csv
+*.tsv
+*.seg
+*.xlsx
+*.xls
+.DS_Store
+Thumbs.db
