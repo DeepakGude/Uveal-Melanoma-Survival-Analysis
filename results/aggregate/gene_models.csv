@@ -1,0 +1,6 @@
+Model,Score,Spread
+Chromosome 3 only,0.76,0.09
+"Penalized Cox, 20 genes",0.84,0.11
+"Elastic-net Cox, 20 genes",0.83,0.1
+"PCA (3 patterns) + Cox, 20 genes",0.84,0.12
+"Random survival forest, 20 genes",0.82,0.1

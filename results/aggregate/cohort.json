@@ -1,0 +1,9 @@
+{
+  "original_patients": 80,
+  "prepared_patients": 76,
+  "prepared_variables": 26,
+  "expression_features": 20511,
+  "progression_events": 30,
+  "deaths": 19,
+  "metastasis_events": 16
+}

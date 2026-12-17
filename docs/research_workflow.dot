@@ -1,0 +1,16 @@
+digraph Research {
+ graph [rankdir=TB, bgcolor="white", pad=.25, nodesep=.30, ranksep=.38, labelloc=t, label="UVEAL MELANOMA  |  RESEARCH WORKFLOW", fontname="DejaVu Sans Bold", fontsize=19, fontcolor="#264f45"];
+ node [shape=box, style="rounded,filled", fillcolor="#f2f6f3", color="#264f45", fontcolor="#243c36", fontname="DejaVu Sans", fontsize=11, margin=".18,.12"];
+ edge [color="#668378", arrowsize=.65, penwidth=1.2];
+ a [label="TCGA clinical records\nCopy-number and mutations"];
+ b [label="RNA expression\n20,511 gene features"];
+ c [label="Patient / sample alignment\n80 original → 76 prepared", fillcolor="#e0ede5"];
+ d [label="Exploratory analysis\nKaplan–Meier and log-rank"];
+ e [label="Gene-only models\nRidge, elastic-net, PCA + Cox, RSF"];
+ f [label="Primary matched comparison\n72 patients / 27 progression events", fillcolor="#e0ede5"];
+ g [label="Training-fold filtering and PCA\nRepeated stratified cross-validation"];
+ h [label="Compare chromosome 3 only\nwith chromosome 3 + gene expression"];
+ i [label="Bootstrap interval + conditional permutation\nSecondary endpoint sensitivity analyses"];
+ j [label="Aggregate metrics and research figures\nΔ C-index +0.0369  |  p = 0.1287", fillcolor="#264f45", fontcolor="white", penwidth=1.5];
+ {rank=same; a;b} a->c;b->c; c->d;c->e;c->f; {rank=same;d;e;f} f->g;g->h;h->i;i->j; e->j [style=dashed];d->j [style=dashed];
+}

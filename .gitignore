@@ -1,8 +1,10 @@
+# Local environments and caches
 .venv/
 __pycache__/
 .ipynb_checkpoints/
 *.py[cod]
 .env
+# Patient-level inputs and outputs
 /data/raw/
 /data/processed/
 /results/generated/
@@ -11,5 +13,15 @@ __pycache__/
 *.seg
 *.xlsx
 *.xls
+# Only reviewed aggregate CSV files are tracked
+!/results/aggregate/*.csv
 .DS_Store
 Thumbs.db
+
+# Original academic materials and local preparation artifacts
+/academic_materials/
+/prepare_capstone.py
+*.zip
+*.tar.gz
+
+.pytest_cache/

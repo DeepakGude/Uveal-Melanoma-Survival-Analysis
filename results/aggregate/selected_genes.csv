@@ -1,0 +1,11 @@
+Gene,Picked in,Higher activity when chromosome 3 is missing (log2),p-value
+HTRA3,25 of 25 splits,3.5,3e-12
+ST8SIA2,25 of 25 splits,2.9,2e-09
+SSX5,24 of 25 splits,4.1,4e-10
+GEM,24 of 25 splits,2.9,3e-10
+ANPEP,23 of 25 splits,2.5,9e-08
+ISM1,22 of 25 splits,4.1,6e-11
+LIMS2,19 of 25 splits,-2.9,2e-11
+SLC1A1,19 of 25 splits,2.5,2e-08
+CORO6,19 of 25 splits,2.6,8e-10
+JPH1,18 of 25 splits,2.8,1e-10

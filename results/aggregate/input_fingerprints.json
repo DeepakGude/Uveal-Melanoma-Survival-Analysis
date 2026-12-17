@@ -1,0 +1,26 @@
+{
+  "data/raw/uvm_tcga_pan_can_atlas_2018_clinical_data.tsv": {
+    "bytes": 31488,
+    "sha256": "f495a0972b83320d61ce29c856cc02310e4905e262275233bbdb8b20e4641e5e"
+  },
+  "data/raw/uvm_tcga_pan_can_atlas_2018/data_timeline_status.txt": {
+    "bytes": 15066,
+    "sha256": "77877654b0c9cf723000477602552851a2e9180a137e6a18148fb69a99c360d2"
+  },
+  "data/raw/uvm_tcga_pan_can_atlas_2018/data_armlevel_cna.txt": {
+    "bytes": 31458,
+    "sha256": "8ecb533a3fef265f7d4fe07bf337cee32bf08f8aff1afbbafcb05d180cae409e"
+  },
+  "data/raw/uvm_tcga_pan_can_atlas_2018/data_mutations.txt": {
+    "bytes": 2110908,
+    "sha256": "fd4b4cf70ca3ced50c0b925e59ce2f480e1f6fc221303da255e6eb39ee6d2d95"
+  },
+  "data/raw/uvm_tcga_pan_can_atlas_2018/data_clinical_patient.txt": {
+    "bytes": 17899,
+    "sha256": "f4f80e10f88560e04a657604b12a4d772024dc7429391c803f6c2d49bdf29e3f"
+  },
+  "data/raw/uvm_tcga_pan_can_atlas_2018/data_mrna_seq_v2_rsem.txt": {
+    "bytes": 11187646,
+    "sha256": "63dd07b8960d008edf174b9654d67c14ea8c6166f6937e52f5515faaa4196455"
+  }
+}

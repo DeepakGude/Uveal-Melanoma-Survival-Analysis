@@ -1,0 +1,4 @@
+Model,Score (C-index),Spread,AUC at 36 months
+Chromosome 3 only,0.76,0.09,0.7
+Genes only (PCA),0.8,0.12,0.76
+Chromosome 3 + genes (PCA),0.8,0.11,0.75
